@@ -1,0 +1,11 @@
+{
+  "Group": "Colecionavel",
+  "Name": "Jam",
+  "Authors": [],
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "LoadBefore": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": false,
+  "SubPlugins": []
+}

@@ -1,0 +1,280 @@
+{
+  "Components": {
+    "Nameplate": {
+      "Text": "trixtinha"
+    },
+    "BackpackInventory": {
+      "Inventory": {
+        "Id": "Empty"
+      }
+    },
+    "UtilityInventory": {
+      "Inventory": {
+        "Id": "Simple",
+        "Capacity": 4,
+        "Items": {}
+      },
+      "ActiveSlot": 0
+    },
+    "EffectController": {},
+    "ObjectiveHistory": {
+      "ObjectiveHistory": {},
+      "ObjectiveLineHistory": {}
+    },
+    "ToolInventory": {
+      "Inventory": {
+        "Id": "Simple",
+        "Capacity": 23,
+        "Items": {}
+      },
+      "ActiveSlot": -1
+    },
+    "UIComponentList": {},
+    "HotbarInventory": {
+      "Inventory": {
+        "Id": "Simple",
+        "Capacity": 9,
+        "Items": {}
+      },
+      "ActiveSlot": 3
+    },
+    "Transform": {
+      "Position": {
+        "X": 8.089143753051758,
+        "Y": 87.0,
+        "Z": 15.424814224243164
+      },
+      "Rotation": {
+        "Pitch": 0.0,
+        "Yaw": -0.9399559497833252,
+        "Roll": 0.0
+      }
+    },
+    "BuilderTools": {
+      "SelectionHistory": true,
+      "LastSavePack": "Colecionavel:Jam"
+    },
+    "StorageInventory": {
+      "Inventory": {
+        "Id": "Simple",
+        "Capacity": 36,
+        "Items": {}
+      }
+    },
+    "Velocity": {
+      "Velocity": {
+        "X": -0.40374677045901225,
+        "Y": 0.0,
+        "Z": -0.8294947644499817
+      }
+    },
+    "Player": {
+      "Version": 5,
+      "UUID": {
+        "$binary": "8XwY5JtISCWFtKgR9PZEhA==",
+        "$type": "04"
+      },
+      "Inventory": {
+        "Version": 4,
+        "ActiveHotbarSlot": 0,
+        "ActiveToolsSlot": -1,
+        "ActiveUtilitySlot": -1
+      },
+      "PlayerData": {
+        "BlockIdVersion": 11,
+        "World": "default",
+        "KnownRecipes": [],
+        "PerWorldData": {
+          "default": {
+            "LastPosition": {
+              "X": 8.089143753051758,
+              "Y": 87.0,
+              "Z": 15.424814224243164,
+              "Pitch": -0.06300012767314911,
+              "Yaw": -0.3228435516357422,
+              "Roll": 0.0
+            },
+            "LastMovementStates": {
+              "Flying": false
+            },
+            "FirstSpawn": false,
+            "DeathPositions": [
+              {
+                "MarkerId": "death-marker-4bae2060-57e8-4333-aad4-dd09e4eeed37",
+                "Transform": {
+                  "X": 117.30120086669922,
+                  "Y": 134.4202117919922,
+                  "Z": -6.841307163238525,
+                  "Pitch": 0.0,
+                  "Yaw": 0.0,
+                  "Roll": 0.0
+                },
+                "Day": 4
+              },
+              {
+                "MarkerId": "death-marker-f7303c43-6f86-4fb8-8852-d2c83c7fdd9b",
+                "Transform": {
+                  "X": 121.15320587158203,
+                  "Y": 135.10414123535156,
+                  "Z": -5.837044715881348,
+                  "Pitch": 0.0,
+                  "Yaw": 0.0,
+                  "Roll": 0.0
+                },
+                "Day": 4
+              },
+              {
+                "MarkerId": "death-marker-389c954a-8e29-481e-a74d-9229390b63f5",
+                "Transform": {
+                  "X": 132.27304077148438,
+                  "Y": 127.45158386230469,
+                  "Z": -5.340172290802002,
+                  "Pitch": 0.0,
+                  "Yaw": 0.0,
+                  "Roll": 0.0
+                },
+                "Day": 4
+              },
+              {
+                "MarkerId": "death-marker-0bf72f5b-f298-4b29-b51a-8a2f380ef45c",
+                "Transform": {
+                  "X": 123.45468139648438,
+                  "Y": 133.0500030517578,
+                  "Z": -0.8476073145866394,
+                  "Pitch": 0.0,
+                  "Yaw": 0.0,
+                  "Roll": 0.0
+                },
+                "Day": 4
+              },
+              {
+                "MarkerId": "death-marker-45f10183-d772-4d39-9cea-7028d7e1c6bb",
+                "Transform": {
+                  "X": -50.32511520385742,
+                  "Y": -62.5001106262207,
+                  "Z": 188.29640197753906,
+                  "Pitch": 0.0,
+                  "Yaw": 0.0,
+                  "Roll": 0.0
+                },
+                "Day": 4
+              }
+            ],
+            "UserMarkers": []
+          }
+        },
+        "DiscoveredZones": [],
+        "DiscoveredInstances": [],
+        "ReputationData": {},
+        "ActiveObjectiveUUIDs": []
+      },
+      "BlockPlacementOverride": false,
+      "HotbarManager": {
+        "SavedHotbars": [
+          {
+            "Id": "Simple",
+            "Capacity": 9,
+            "Items": {}
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "CurrentHotbar": 0
+      },
+      "GameMode": "Creative"
+    },
+    "Invulnerable": {},
+    "HitboxCollision": {
+      "Version": 1,
+      "HitboxCollisionConfigId": "SoftCollision"
+    },
+    "UniqueItemUsages": {
+      "UniqueItemUsed": []
+    },
+    "Instance": {},
+    "UUID": {
+      "UUID": {
+        "$binary": "8XwY5JtISCWFtKgR9PZEhA==",
+        "$type": "04"
+      }
+    },
+    "EntityStats": {
+      "Version": 5,
+      "Stats": {
+        "Oxygen": {
+          "Id": "Oxygen",
+          "Value": 100.0
+        },
+        "Mana": {
+          "Id": "Mana",
+          "Value": 0.0
+        },
+        "Health": {
+          "Id": "Health",
+          "Value": 100.0
+        },
+        "GlidingActive": {
+          "Id": "GlidingActive",
+          "Value": 0.0
+        },
+        "Immunity": {
+          "Id": "Immunity",
+          "Value": 0.0
+        },
+        "Stamina": {
+          "Id": "Stamina",
+          "Value": 10.0
+        },
+        "SignatureCharges": {
+          "Id": "SignatureCharges",
+          "Value": 0.0
+        },
+        "Ammo": {
+          "Id": "Ammo",
+          "Value": 0.0
+        },
+        "Unknown": {
+          "Id": "Unknown",
+          "Value": 0.0
+        },
+        "SignatureEnergy": {
+          "Id": "SignatureEnergy",
+          "Value": 0.0
+        },
+        "DeployablePreview": {
+          "Id": "DeployablePreview",
+          "Value": 0.0
+        },
+        "StaminaRegenDelay": {
+          "Id": "StaminaRegenDelay",
+          "Value": 0.0
+        },
+        "MagicCharges": {
+          "Id": "MagicCharges",
+          "Value": 0.0
+        }
+      }
+    },
+    "ArmorInventory": {
+      "Inventory": {
+        "Id": "Simple",
+        "Capacity": 4,
+        "Items": {}
+      }
+    },
+    "HeadRotation": {
+      "Rotation": {
+        "Pitch": -0.06300012767314911,
+        "Yaw": -0.3228435516357422,
+        "Roll": 0.0
+      }
+    }
+  }
+}

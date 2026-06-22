@@ -1,0 +1,7 @@
+{
+  "VoiceEnabled": true,
+  "MaxHearingDistance": 32.0,
+  "FullVolumeDistance": 4.0,
+  "DeadPlayersCanHear": false,
+  "MutedPlayers": []
+}

@@ -1,0 +1,41 @@
+{
+  "Version": 4,
+  "ServerName": "Hytale Server",
+  "MOTD": "",
+  "Password": "",
+  "MaxPlayers": 100,
+  "MaxViewRadius": 32,
+  "Defaults": {
+    "World": "default",
+    "GameMode": "Adventure"
+  },
+  "ConnectionTimeouts": {},
+  "RateLimit": {},
+  "Modules": {
+    "PathPlugin": {
+      "Modules": {}
+    },
+    "Telemetry": {
+      "Modules": {}
+    }
+  },
+  "LogLevels": {},
+  "Mods": {
+    "Colecionavel:Jam": {
+      "Enabled": true
+    }
+  },
+  "DisplayTmpTagsInStrings": false,
+  "PlayerStorage": {
+    "Type": "Hytale"
+  },
+  "Update": {},
+  "Backup": {
+    "Enabled": true,
+    "FrequencyMinutes": 30,
+    "Directory": "backup",
+    "MaxCount": 5,
+    "ArchiveMaxCount": 5
+  },
+  "WorldMap": {}
+}

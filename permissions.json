@@ -1,0 +1,21 @@
+{
+  "users": {
+    "6dcaf241-5a8e-4b37-b310-4b380c9a5be6": {
+      "groups": [
+        "hytale:Admin"
+      ]
+    },
+    "f17c18e4-9b48-4825-85b4-a811f4f64484": {
+      "groups": [
+        "hytale:Builder",
+        "hytale:Admin"
+      ]
+    },
+    "7abadca2-7db0-4894-8858-91a75f0a13a4": {
+      "groups": [
+        "hytale:Builder",
+        "hytale:Admin"
+      ]
+    }
+  }
+}
